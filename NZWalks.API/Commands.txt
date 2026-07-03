@@ -1,0 +1,39 @@
+﻿### Entity Framework migrations
+- From Package Manager Console
+1) Add-Migration "Initial migration"
+2) Update-Database
+
+- Multiple dbcontext exists (e.g. NZWalksAuthDbContext)
+1) Add-Migration "Creating Auth Database" -Context "NZWalksAuthDbContext"
+2) Update-Database -Context "NZWalksAuthDbContext"
+
+### SQL Server commands
+- Insert record in Regions
+```
+Insert into Regions
+([Id], [Code], [Name], [RegionImageUrl])
+values ('770549ea-e046-4600-8acf-b68ba20d6618', 'AKL', 'Auckland', 'some-image-url.jpg');
+```
+
+
+
+
+Example utility data notes:
+``` example registered reader user creds
+{
+  "username": "test1@testemail.com",
+  "password": "Test123@",
+  "roles": [
+    "Reader"
+  ]
+}
+```
+``` writer role user
+{
+  "username": "testwriter@test.com",
+  "password": "writer123@",
+  "roles": [
+    "Writer"
+  ]
+}
+```
